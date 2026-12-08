@@ -1,13 +1,13 @@
 # Named Items Stays
 
 A Minecraft Java data pack that allows selected named items to avoid despawning.
-Compatible Versions 26.2 and 26.3.
+Compatible Versions 26.2 and 26.4.
 
 ## Configuration
 
 You can edit the file "eligible.json" to include the types of named items that should be affected by this data pack.
 
-```text
+```
 data/named-items-stays/tags/item/eligible.json
 ```
 
@@ -35,6 +35,7 @@ When adding multiple entries to the JSON file, every entry except the last one n
 
 
 # Removing protected items
+The no_despawn tag remains on already tagged items!
 After removing the data pack, run this command to remove protected dropped items from currently loaded areas:
 
 /kill @e[type=item,tag=no_despawn]
@@ -46,7 +47,7 @@ To remove protected items automatically as areas load, configure a command block
 Type: Repeating
 Condition: Unconditional
 Redstone: Always Active
-Use this command:
+Enter following command
 
 kill @e[type=item,tag=no\_despawn]
 
